@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Tweet Composer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>AI Tweet Composer</h1>
+    <p>Turn one idea into 5 punchy tweet variations under 280 characters.</p>
+  </header>
+  <div class="card">
+    <label for="idea">Your idea</label>
+    <textarea id="idea" placeholder="e.g. why most cold emails fail"></textarea>
+    <div class="row">
+      <div><label>Style</label><select id="style"><option>Hot Take</option><option>Listicle</option><option>Question</option><option>Story</option><option>Mini-Lesson</option></select></div>
+    </div>
+    <button class="btn btn-primary" id="go">Compose Tweets</button>
+  </div>
+  <div class="card"><h2>Variations</h2><div id="out"></div></div>
+  <footer>Runs entirely in your browser. Nothing is sent anywhere.</footer>
+</div>
+<div class="toast" id="toast">Copied!</div>
+<script src="script.js"></script>
+</body>
+</html>
